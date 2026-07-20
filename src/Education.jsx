@@ -29,7 +29,7 @@ function Education() {
                 </h3>
 
                 <p className="text-cyan-400 text-base md:text-lg">
-                  Your College Name
+                  GIET,Ghangapatna BBSR
                 </p>
 
                 <p className="text-gray-400 text-sm md:text-base">
