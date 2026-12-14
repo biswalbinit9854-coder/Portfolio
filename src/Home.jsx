@@ -1,5 +1,5 @@
 import React from "react";
-import img from "./Images/image.png";
+import img from "./Images/Binit.png";
 
 function Home() {
   return (
